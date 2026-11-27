@@ -1,4 +1,4 @@
-Hi there, I’m Sazzad Sharif
+Hi there, I’m Sazzad Sharif Sajid
 
 I’m a Computer Science and Engineering undergraduate at Daffodil International University, turning caffeine into code, fixing bugs, and wondering why my code worked five minutes ago.
 
